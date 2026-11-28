@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import styles from "@/styles/components/services-cards.module.scss";
+import { createElement } from "react";
 
 type ServiceCardsProps = {
   href?: string;
@@ -9,6 +10,7 @@ type ServiceCardsProps = {
   width: number;
   height: number;
   sizes?: string;
+  headingTag?: "h2" | "h3";
   title: string;
   descriptionCard: string;
 };
@@ -19,9 +21,10 @@ export default function ServiceCards({
   alt,
   width,
   height,
+  sizes,
+  headingTag = "h3",
   title,
   descriptionCard,
-  sizes,
 }: ServiceCardsProps) {
   const cardContent = (
     <>
@@ -34,7 +37,7 @@ export default function ServiceCards({
         className={styles.cardImage}
       />
       <div className={styles.blocDescription}>
-        <h3 className={styles.cardTitle}>{title}</h3>
+        {createElement(headingTag, { className: styles.cardTitle }, title)}
         <p className={styles.descriptionCard}>{descriptionCard}</p>
         {href ? (
           <p className={styles.fakeLink}>

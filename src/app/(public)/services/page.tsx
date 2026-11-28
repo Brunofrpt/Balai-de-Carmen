@@ -34,6 +34,7 @@ export default function Prestations() {
               alt="vue en hauteur de cages d'escaliers parisiennes"
               width={750}
               height={1000}
+              headingTag="h2"
               sizes="(min-width: 1300px) 401px, (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 48px)"
               title="Entretien d'immeubles et de copropriétés"
               descriptionCard="Un hall impeccable, des escaliers qui respirent la propreté : c'est la 
@@ -45,6 +46,7 @@ export default function Prestations() {
               alt="Intérieur d'un de nos salons de coiffure que nous nettoyons"
               width={700}
               height={525}
+              headingTag="h2"
               sizes="(min-width: 1300px) 401px, (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 48px)"
               title="Nettoyage de bureaux et locaux professionnels"
               descriptionCard="Avoir un local professionnel impeccable est primordial,
@@ -56,6 +58,7 @@ export default function Prestations() {
               alt="des conteneurs poubelles sortis sur la voie publique"
               width={700}
               height={336}
+              headingTag="h2"
               sizes="(min-width: 1300px) 401px, (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 48px)"
               title="Sortie et rentrée de vos containers à ordures"
               descriptionCard="Nos équipes s'occupent de sortir et rentrer les poubelles de votre
