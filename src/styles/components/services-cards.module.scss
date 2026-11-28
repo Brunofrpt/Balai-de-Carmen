@@ -1,5 +1,4 @@
 @use "@/styles/abstracts/variables" as variables;
-@use "@/styles/abstracts/mixins" as mixins;
 
 .card {
   display: flex;
@@ -73,12 +72,6 @@
 
 .arrow {
   transition: transform 200ms ease;
-}
-
-@include mixins.tablet {
-  .card {
-    flex: 1 1 0;
-  }
 }
 
 // -------------préférence de réduction des animations-----------------
