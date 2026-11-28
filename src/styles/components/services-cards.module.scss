@@ -13,10 +13,18 @@
 .cardInteractive {
   transition: box-shadow 500ms ease;
 
-  &:hover {
+  &:hover,
+  &:focus-within {
     box-shadow: 0 20px 60px -20px variables.$secondary-color-accent;
   }
-  &:hover .cardImage {
+
+  &:hover .arrow,
+  &:focus-within .arrow {
+    transform: translateX(6px);
+  }
+
+  &:hover .cardImage,
+  &:focus-within .cardImage {
     transform: scale(1.05);
   }
 }
@@ -61,9 +69,6 @@
   padding-top: 4px;
   color: variables.$secondary-color;
   gap: variables.$spacing-sm;
-  &:hover .arrow {
-    transform: translateX(6px);
-  }
 }
 
 .arrow {
@@ -82,12 +87,13 @@
   .cardInteractive {
     transition: none;
 
-    &:hover .cardImage {
+    &:hover .cardImage,
+    &:focus-within .cardImage {
       transform: none;
     }
-  }
-  .fakeLink {
-    &:hover .arrow {
+
+    &:hover .arrow,
+    &:focus-within .arrow {
       transform: none;
     }
   }
