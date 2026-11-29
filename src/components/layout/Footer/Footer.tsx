@@ -3,6 +3,7 @@ import Logo from "../Logo/Logo";
 import styles from "@/styles/layout/footer.module.scss";
 import Contact from "./Contact";
 import Link from "next/link";
+import CopyrightYear from "./CopyrightYear";
 
 const currentDate = new Date();
 
@@ -26,8 +27,8 @@ export default function Footer() {
           <ul className={styles.footerBottomList} role="list">
             <li>
               <p>
-                © {currentDate.getFullYear()} Le Balai de Carmen. Tous droits
-                réservés.
+                © <CopyrightYear initialYear={currentDate.getFullYear()} /> Le
+                Balai de Carmen. Tous droits réservés.
               </p>
             </li>
             <li>
