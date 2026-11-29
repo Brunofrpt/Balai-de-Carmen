@@ -6,6 +6,8 @@ function getYearSnapshot() {
   const currentDate = new Date();
   return currentDate.getFullYear();
 }
+// L'année est relue au chargement ; aucune écoute permanente n'est installée.
+// La fonction de nettoyage retournée est donc volontairement vide.
 function subscribe() {
   return function unsubscribe() {};
 }
