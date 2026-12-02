@@ -1,3 +1,4 @@
+import { prestations } from "@/data/prestations";
 import styles from "@/styles/pages/accueil.module.scss";
 import sectionStyles from "@/styles/layout/sections.module.scss";
 import Container from "@/components/layout/Container/Container";
@@ -46,39 +47,20 @@ export default function Home() {
             />
           </header>
           <ul className={sectionStyles.servicesList} role="list">
-            <ServiceCards
-              href="/services/entretien-immeubles-&-coproprietees"
-              src="/etages.webp"
-              alt="vue en hauteur de cages d'escaliers parisiennes"
-              width={750}
-              height={1000}
-              sizes="(min-width: 1300px) 401px, (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 48px)"
-              title="Entretien d'immeubles et de copropriétés"
-              descriptionCard="Un hall impeccable, des escaliers qui respirent la propreté : c'est la 
-                première impression qu'offre votre immeuble à ses résidents et visiteurs."
-            />
-            <ServiceCards
-              href="/services/bureaux-et-locaux-professionnels"
-              src="/salon.webp"
-              alt="Intérieur d'un de nos salons de coiffure que nous nettoyons"
-              width={700}
-              height={525}
-              sizes="(min-width: 1300px) 401px, (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 48px)"
-              title="Nettoyage de bureaux et locaux professionnels"
-              descriptionCard="Avoir un local professionnel impeccable est primordial,
-                que ce soit parce que vous y recevez des clients ou pour travailler dans de bonnes conditions."
-            />
-            <ServiceCards
-              href="/services/sortie-de-poubelles"
-              src="/poubelles.webp"
-              alt="des conteneurs poubelles sortis sur la voie publique"
-              width={700}
-              height={336}
-              sizes="(min-width: 1300px) 401px, (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 48px)"
-              title="Sortie et rentrée de vos containers à ordures"
-              descriptionCard="Nos équipes s'occupent de sortir et rentrer les poubelles de votre
-                copropriété aux horaires prévus par la municipalité. Et vous, qui sort vos poubelles ?"
-            />
+            {prestations.map((prestation) => (
+              <ServiceCards
+                key={prestation.slug}
+                href={`/services/${prestation.slug}`}
+                src={prestation.src}
+                alt={prestation.alt}
+                width={prestation.width}
+                height={prestation.height}
+                title={prestation.title}
+                descriptionCard={prestation.descriptionCard}
+                headingTag="h3"
+                sizes="(min-width: 1300px) 401px, (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 48px)"
+              />
+            ))}
           </ul>
           <ButtonLink href="/services" variant="text">
             Découvrir tous nos services
