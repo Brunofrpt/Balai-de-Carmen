@@ -5,7 +5,7 @@ type SectionIntroProps = {
   label?: string;
   title: string;
   titleSpan: string;
-  description: string;
+  description?: string;
   labelClassName?: string;
   titleClassName?: string;
   accentTitleClassName?: string;
@@ -21,7 +21,7 @@ type SectionIntroProps = {
 
 /**
  * Affiche une introduction composée d'un label facultatif, d'un titre en deux parties
- * et d'une description.
+ * et d'une description facultatif.
  *
  * Les éléments sont rendus dans un fragment React : un paragraphe, un titre
  * contenant un span accentué, puis un second paragraphe. Le parent fournit
@@ -83,14 +83,17 @@ export default function SectionIntro({
           {titleSpan}
         </span>,
       )}
-
-      <p
-        className={`${styles.description} ${descriptionClassName} ${
-          variant === "hero" ? styles.heroDescription : ""
-        }`}
-      >
-        {description}
-      </p>
+      {description ? (
+        <p
+          className={`${styles.description} ${descriptionClassName} ${
+            variant === "hero" ? styles.heroDescription : ""
+          }`}
+        >
+          {description}
+        </p>
+      ) : (
+        ""
+      )}
     </>
   );
 }
