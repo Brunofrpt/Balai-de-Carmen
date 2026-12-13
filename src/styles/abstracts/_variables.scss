@@ -7,6 +7,8 @@ $secondary-color-accent: #992b6d40;
 $secondary-color-hover: #8a2762;
 $third-color: #ae568b;
 $border-card-color: #edd7e4;
+$background-cards-color: white;
+$background-sections-color-secondary: rgba($primary-color-accent, 0.6);
 
 $text-primary-color: #34152bbf;
 $text-primary-opaque: #34152b;
@@ -57,3 +59,10 @@ $breakpoint-tablet: 768px; // À synchroniser avec les requêtes matchMedia de H
 $breakpoint-desktop: 1024px;
 
 $container-max-width: 1300px; // Largeur partagée par le container et le calcul de centrage du header.scss
+
+$hero-overlay: linear-gradient(
+  to right,
+  rgba($primary-color, 0.95) 0%,
+  rgba($primary-color, 0.85) 60%,
+  rgba($primary-color, 0.45) 100%
+);

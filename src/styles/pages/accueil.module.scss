@@ -38,7 +38,7 @@
 //------------------------------------- section À propos -----------------------------------------//
 
 .aPropos {
-  background-color: rgba(variables.$primary-color-accent, 0.6);
+  background-color: variables.$background-sections-color-secondary;
 
   .aProposContainer {
     gap: variables.$spacing-intra-section;

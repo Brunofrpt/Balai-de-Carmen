@@ -6,7 +6,7 @@
   border-radius: 20px;
   overflow: hidden;
   border: solid 1px variables.$border-card-color;
-  background-color: white;
+  background-color: variables.$background-cards-color;
 }
 
 .cardInteractive {
