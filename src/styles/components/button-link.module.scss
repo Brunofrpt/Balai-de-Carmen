@@ -16,7 +16,7 @@
   gap: variables.$spacing-sm;
   transition: background-color 200ms ease;
   &:hover .arrow {
-    transform: translateX(6px);
+    transform: translateX(var(--arrow-offset));
   }
   &:hover {
     background-color: variables.$secondary-color-hover;
@@ -25,6 +25,12 @@
 
 .arrow {
   transition: transform 200ms ease;
+  --arrow-offset: 6px;
+}
+
+.arrowLeft {
+  order: -1;
+  --arrow-offset: -6px;
 }
 
 .light {
@@ -41,7 +47,7 @@
   color: variables.$secondary-color;
   gap: variables.$spacing-sm;
   &:hover .arrow {
-    transform: translateX(6px);
+    transform: translateX(var(--arrow-offset));
   }
   padding: 0;
 }

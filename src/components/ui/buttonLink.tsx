@@ -7,6 +7,7 @@ type ButtonLinkProps = {
   children: ReactNode;
   variant?: "dark" | "light" | "text";
   className?: string;
+  arrowDirection?: "left" | "right";
 };
 
 export default function ButtonLink({
@@ -14,6 +15,7 @@ export default function ButtonLink({
   children,
   variant = "dark",
   className = "",
+  arrowDirection = "right",
 }: ButtonLinkProps) {
   return (
     <Link
@@ -22,8 +24,11 @@ export default function ButtonLink({
     >
       {children}
       {variant === "dark" || variant === "text" ? (
-        <span aria-hidden="true" className={styles.arrow}>
-          →
+        <span
+          aria-hidden="true"
+          className={`${styles.arrow} ${arrowDirection === "left" ? styles.arrowLeft : ""}`}
+        >
+          {arrowDirection === "right" ? "→" : "←"}
         </span>
       ) : (
         ""
