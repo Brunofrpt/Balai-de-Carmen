@@ -1,0 +1,111 @@
+@use "@/styles/abstracts/variables" as variables;
+@use "@/styles/abstracts/mixins" as mixins;
+
+.heroSection {
+  background-image: variables.$hero-overlay, var(--hero-image);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-block: variables.$spacing-hero;
+}
+
+.detailPrestation {
+  background-color: rgba(variables.$primary-color, 0.95);
+
+  .detailPrestationContent {
+    display: grid;
+    gap: variables.$spacing-intra-section;
+    grid-template-columns: 1fr;
+    align-items: center;
+  }
+}
+
+.includedPrestations {
+  background-color: variables.$background-cards-color;
+  box-shadow: 0 20px 60px -20px variables.$secondary-color-accent;
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-ml;
+  border-radius: 20px;
+  overflow: hidden;
+  border: solid 1px variables.$border-card-color;
+  padding: variables.$spacing-xl;
+  font-family: var(--font-cormorant-garamond);
+  color: variables.$text-primary-opaque;
+}
+
+.prestationsIncluses {
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-sm;
+}
+
+.includedSubTitle {
+  font-size: variables.$font-size-ml;
+  line-height: variables.$font-size-ml-line-height;
+  font-weight: 400;
+}
+
+.includedItem {
+  display: flex;
+  align-items: flex-start;
+  gap: variables.$spacing-xs;
+  font-family: var(--font-inter);
+  font-size: variables.$font-size-sm;
+  line-height: variables.$font-size-sm-line-height;
+  color: #34152bcc;
+}
+
+.includedItemIcon {
+  flex-shrink: 0;
+  color: variables.$secondary-color;
+
+  circle {
+    fill: variables.$primary-color-accent;
+  }
+}
+
+//------------------------------------- sections cards -----------------------------------------//
+.autresPrestations {
+  background-color: variables.$background-sections-color-secondary;
+
+  .autresPrestationsContent {
+    gap: variables.$spacing-intra-section;
+    align-items: center;
+  }
+}
+
+.servicesList {
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-ml;
+  width: 100%;
+  max-width: 572px;
+}
+
+//------------------------------------- Media queries -----------------------------------------//
+
+@include mixins.tablet {
+  .heroSection {
+    padding-block: variables.$spacing-hero-tablet;
+  }
+  .detailPrestation {
+    .detailPrestationContent {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .includedPrestations {
+    padding: variables.$spacing-xxl;
+  }
+  .servicesList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 896px;
+  }
+}
+
+@include mixins.desktop {
+  .heroSection {
+    padding-block: variables.$spacing-hero-desktop;
+  }
+}
