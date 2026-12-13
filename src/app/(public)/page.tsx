@@ -91,9 +91,9 @@ export default function Home() {
               className={styles.facadeImg}
               src="/copro2.webp"
               alt="façade d'immeuble haussmannien"
-              width={1000}
-              height={563}
-              sizes="(min-width: 1300px) 594px, (min-width: 768px) calc(50vw - 56px), calc(100vw - 48px)"
+              width={1920}
+              height={1080}
+              sizes="(min-width: 1300px) 1320px, (min-width: 768px) calc((50vw - 56px) * 20 / 9), calc((100vw - 48px) * 20 / 9)"
             />
           </div>
         </Container>
