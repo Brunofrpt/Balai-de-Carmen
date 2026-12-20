@@ -1,0 +1,81 @@
+@use "@/styles/abstracts/variables" as variables;
+@use "@/styles/abstracts/mixins" as mixins;
+
+.aPropos {
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-section;
+  .aProposContainer {
+    gap: variables.$spacing-intra-section;
+  }
+}
+
+.description {
+  white-space: pre-line;
+}
+
+.blocImage {
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+}
+
+.facadeImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.highlights {
+  background-color: variables.$background-sections-color-secondary;
+  .highlightsContainer {
+    gap: variables.$spacing-intra-section;
+  }
+}
+
+.highlightsList {
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-intra-section;
+  padding-block: variables.$spacing-intra-section;
+}
+
+.highlightsItem {
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-xs;
+  font-family: var(--font-inter);
+  font-size: variables.$font-size-xs;
+  line-height: variables.$font-size-xs-line-height;
+  letter-spacing: 3.6px;
+  text-align: center;
+  color: #735b6a;
+  text-transform: uppercase;
+}
+
+.highlightsItemLabel {
+  font-family: var(--font-great-vibes);
+  font-size: variables.$font-size-max;
+  line-height: variables.$font-size-max;
+  color: variables.$secondary-color;
+}
+
+@include mixins.tablet {
+  .aPropos {
+    .aProposContainer {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: center;
+    }
+  }
+
+  .highlightsList {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .highlightsItemLabel {
+    font-size: variables.$font-size-max + 0.75rem;
+    line-height: variables.$font-size-max-line-height;
+  }
+}
