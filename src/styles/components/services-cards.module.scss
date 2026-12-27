@@ -14,7 +14,7 @@
 
   &:hover,
   &:focus-within {
-    box-shadow: 0 20px 60px -20px variables.$secondary-color-accent;
+    box-shadow: variables.$shadow-card;
   }
 
   &:hover .arrow,
