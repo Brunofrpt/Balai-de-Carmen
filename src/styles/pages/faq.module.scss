@@ -1,0 +1,87 @@
+@use "@/styles/abstracts/variables" as variables;
+@use "@/styles/abstracts/mixins" as mixins;
+
+.faq {
+  padding-block: variables.$spacing-section;
+  background-color: variables.$primary-color;
+}
+
+.sectionHeader {
+  padding-block-end: variables.$spacing-ml;
+}
+
+.faqBloc {
+  font-family: var(--font-cormorant-garamond);
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-ml;
+}
+
+.faqBlocTitle {
+  font-size: variables.$font-size-l;
+  line-height: variables.$font-size-l-line-height;
+  font-weight: 400;
+}
+
+.faqQuestions {
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-s;
+}
+
+.faqItem {
+  border: 1px solid variables.$border-card-color;
+  padding-block: variables.$spacing-m;
+  padding-inline: variables.$spacing-ml;
+  border-radius: 20px;
+  background-color: variables.$background-cards-color;
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-sm;
+  &[open] {
+    box-shadow: variables.$shadow-card;
+    .faqIcon {
+      rotate: (45deg);
+    }
+  }
+}
+
+.questions {
+  font-size: variables.$font-size-m;
+  line-height: variables.$font-size-m-line-height;
+  font-weight: 500;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: variables.$spacing-sm;
+}
+
+.faqIcon {
+  flex-shrink: 0;
+  color: variables.$secondary-color;
+  transition: rotate 200ms ease;
+}
+
+.faqItem p {
+  font-family: var(--font-inter);
+  font-size: variables.$font-size-base;
+  line-height: variables.$font-size-base-line-height;
+  font-weight: 400;
+  color: variables.$text-primary-color;
+}
+
+.cta {
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-ml;
+  justify-content: center;
+  align-items: center;
+  padding-block: variables.$spacing-section;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faqIcon {
+    transition: none;
+  }
+}

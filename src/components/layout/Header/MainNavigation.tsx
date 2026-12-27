@@ -11,6 +11,7 @@ const navigationLinks = [
   { href: "/", label: "Accueil" },
   { href: "/services", label: "Services" },
   { href: "/a-propos", label: "À propos" },
+  { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
   { href: "/#devis", label: "Devis Gratuit" },
 ];
