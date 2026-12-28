@@ -1,7 +1,7 @@
 import Container from "../Container/Container";
 import Logo from "../Logo/Logo";
 import styles from "@/styles/layout/footer.module.scss";
-import Contact from "./Contact";
+import ContactDetails from "@/components/ui/contactDetails";
 import Link from "next/link";
 import CopyrightYear from "./CopyrightYear";
 
@@ -19,7 +19,7 @@ export default function Footer() {
               Paris.
             </p>
           </div>
-          <Contact />
+          <ContactDetails />
         </div>
       </Container>
       <div className={styles.footerBottom}>

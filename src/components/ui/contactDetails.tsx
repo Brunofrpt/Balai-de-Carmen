@@ -1,9 +1,9 @@
 "use client";
 
 import Obfuscate from "react-obfuscate";
-import styles from "@/styles/layout/footer.module.scss";
+import styles from "@/styles/components/contact-details.module.scss";
 
-export default function Contact() {
+export default function ContactDetails() {
   return (
     <div className={styles.blocContact}>
       <h2 className={styles.contactTitle}>CONTACT</h2>

@@ -34,35 +34,6 @@
   line-height: variables.$font-size-base-line-height;
 }
 
-.blocContact {
-  display: flex;
-  flex-direction: column;
-  gap: variables.$spacing-sm;
-}
-
-.blocContact address {
-  font-style: normal;
-}
-
-.contactTitle {
-  font-family: var(--font-cormorant-garamond);
-  font-size: variables.$font-size-xs;
-  font-weight: 400;
-  letter-spacing: 3.6px;
-}
-
-.contactList {
-  display: flex;
-  flex-direction: column;
-  gap: variables.$spacing-s;
-}
-
-.contactItem {
-  display: flex;
-  align-items: center;
-  gap: variables.$spacing-s;
-}
-
 .footerBottom {
   font-size: variables.$font-size-xs;
   border-top: 1px solid variables.$border-color-secondary;

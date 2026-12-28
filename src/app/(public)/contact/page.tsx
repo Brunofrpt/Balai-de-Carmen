@@ -1,10 +1,10 @@
-import Contact from "@/components/layout/Footer/Contact";
+import ContactDetails from "@/components/ui/contactDetails";
 
 export default function ContactPage() {
   return (
     <section>
       <h1> Contact</h1>
-      <Contact />
+      <ContactDetails />
     </section>
   );
 }
