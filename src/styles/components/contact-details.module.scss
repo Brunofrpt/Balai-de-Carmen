@@ -28,3 +28,36 @@
   align-items: center;
   gap: variables.$spacing-s;
 }
+
+.contactText {
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-xxs;
+}
+
+/* ------------------------------- styles pour la variantes detailed utilisée dans la page contact --------------------*/
+
+.detailed .contactList {
+  gap: variables.$spacing-m;
+}
+
+.detailed .labels {
+  color: variables.$text-primary-color;
+  text-transform: uppercase;
+  font-family: var(--font-inter);
+  font-size: variables.$font-size-xs;
+  line-height: variables.$font-size-xs-line-height;
+  letter-spacing: 0.225rem;
+}
+
+.detailed .contactIcon {
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: variables.$primary-color-accent;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: variables.$secondary-color;
+}
