@@ -2,59 +2,59 @@
 @use "@/styles/abstracts/mixins" as mixins;
 
 .contactForm {
-    padding: variables.$spacing-xl;
-    display: flex;
-    flex-direction: column;
-    gap: variables.$spacing-m;
-    background-color: variables.$background-cards-color;
-    border: solid 1px variables.$border-card-color;
-    border-radius: 20px;
+  padding: variables.$spacing-xl;
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-m;
+  background-color: variables.$background-cards-color;
+  border: solid 1px variables.$border-card-color;
+  border-radius: 20px;
 }
 
 .labels {
-    display: flex;
-    flex-direction: column;
-    gap: variables.$spacing-xs;
-    text-transform: uppercase;
-    color: variables.$text-primary-color;
-    font-family: var(--font-inter);
-    font-size: variables.$font-size-xs;
-    line-height: variables.$font-size-xs-line-height;
-    letter-spacing: 0.225rem;
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing-xs;
+  text-transform: uppercase;
+  color: variables.$text-primary-color;
+  font-family: var(--font-inter);
+  font-size: variables.$font-size-xs;
+  line-height: variables.$font-size-xs-line-height;
+  letter-spacing: 0.225rem;
 }
 
 .formControl {
-    padding-inline: variables.$spacing-sm;
-    padding-block: variables.$spacing-s;
-    border-radius: 20px;
-    border: solid 1px variables.$border-card-color;
-    background-color: variables.$primary-color;
-    font-size: variables.$font-size-base;
-    line-height: variables.$font-size-base-line-height;
-    font-weight: 400;
+  padding-inline: variables.$spacing-sm;
+  padding-block: variables.$spacing-s;
+  border-radius: 20px;
+  border: solid 1px variables.$border-card-color;
+  background-color: variables.$primary-color;
+  font-size: variables.$font-size-base;
+  line-height: variables.$font-size-base-line-height;
+  font-weight: 400;
 }
 
 .formControl::placeholder {
-    color: rgba(variables.$text-primary-opaque, 0.6);
-    opacity: 1;
+  color: rgba(variables.$text-primary-opaque, 0.6);
+  opacity: 1;
 }
 
 .contactForm textarea {
-    resize: none;
-    min-height: 120px;
+  resize: none;
+  min-height: 120px;
 }
 
 .button {
-    color: variables.$primary-color;
-    background-color: variables.$secondary-color;
-    border-radius: 2147483647px;
-    border: none;
-    display: inline-flex;
-    justify-content:center;
-    align-items: center;
-    gap: variables.$spacing-xs;
-    padding: 14px 28px;
-    &:hover {
+  color: variables.$primary-color;
+  background-color: variables.$secondary-color;
+  border-radius: 2147483647px;
+  border: none;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: variables.$spacing-xs;
+  padding: 14px 28px;
+  &:hover {
     background-color: variables.$secondary-color-hover;
   }
 }
